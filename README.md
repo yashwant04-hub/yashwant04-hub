@@ -11,10 +11,10 @@
 ## ⭐ Highlights
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-1-dark.svg"><img src="./assets/stat-1-light.svg" width="205" alt="1+ yr Shipping software: Backend · web · AI Node.js · React · Python"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-2-dark.svg"><img src="./assets/stat-2-light.svg" width="205" alt="3 TQS platforms: ERP · customer portal Parivar staff app"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-3-dark.svg"><img src="./assets/stat-3-light.svg" width="205" alt="500+ DSA problems: LeetCode and other coding platforms"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-4-dark.svg"><img src="./assets/stat-4-light.svg" width="205" alt="AWS Certified: Solutions Architect Associate (SAA-C03)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-1-dark.svg"><img src="./assets/stat-1-light.svg" width="196" alt="1+ yr Shipping software: Backend · web · AI Node.js · React · Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-2-dark.svg"><img src="./assets/stat-2-light.svg" width="196" alt="3 TQS platforms: ERP · customer portal Parivar staff app"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-3-dark.svg"><img src="./assets/stat-3-light.svg" width="196" alt="500+ DSA problems: LeetCode and other coding platforms"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-4-dark.svg"><img src="./assets/stat-4-light.svg" width="196" alt="AWS Certified: Solutions Architect Associate (SAA-C03)"></picture>
 </p>
 
 > **I build the backend behind daily logistics operations.** At TQS Logistics I work on the APIs, background jobs, courier integrations and release pipeline that the operations team relies on.
